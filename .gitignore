@@ -1,0 +1,21 @@
+# 编译产物
+out/
+dist/
+*.class
+
+# 运行时数据（题目/成绩由用户生成）
+data/
+exports/
+
+# 开发过程中生成的截图、临时文件
+tools/*.png
+tools/*.class
+tools/*-data/
+tools/*.txt
+!tools/console-input.txt
+*.tmp
+*.log
+
+# IDE
+.idea/
+*.iml
